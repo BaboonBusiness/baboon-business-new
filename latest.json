@@ -1,0 +1,22 @@
+{
+    "version":  "0.1.85",
+    "code":  86,
+    "date":  "2026-12-30T12:47:18Z",
+    "bytes":  459054929,
+    "sha256":  "60554a41a2e5804d4187a1caeef3f8813a9e77f9381d45abfcd9719f05282935",
+    "notes":  [
+                  "Tutorial: the first time you play, a training room shows you how to move, climb and grab. Do it again any time from SETTINGS",
+                  "Somebody in a monster\u0027s hand stays in the hand, however fast it swings, and flies the moment they are let go",
+                  "New sounds for bodies that are thrown or hit the ground",
+                  "Punch somebody and their body goes where they really go",
+                  "Portals look like portals: each one shows the place behind it",
+                  "Shelves, lamps, pipes, crates and thousands of other things you could reach through are solid now",
+                  "You stand still on slopes, you no longer creep downhill",
+                  "BABOON BUSINESS: walk up the ramp into the back of the van, stand in there while it drives, and touch what you loaded",
+                  "Something waits on the road to the mart. Brake hard, swerve, and get back in the van in time",
+                  "On the tablet, GO HOME is on the main page only and asks before it takes you home",
+                  "New picture quality in SETTINGS, called DLSS 5: our own sharpest mode, not made by NVIDIA. It asks twice, because it is heavy",
+                  "Your player ID is only in SETTINGS, hidden until you press ENTER. Do not share it with anybody",
+                  "Everyone in a room needs this version: older versions can\u0027t join"
+              ]
+}
