@@ -1,16 +1,17 @@
 {
-    "version":  "0.1.87",
-    "code":  88,
-    "date":  "2026-12-31T01:36:23Z",
-    "bytes":  460305353,
-    "sha256":  "4b580ffe16090f662a70b4507f5943c6bc52bd93bde7d7349cf5437379092943",
+    "version":  "0.1.88",
+    "code":  89,
+    "date":  "2026-12-31T20:33:32Z",
+    "bytes":  492451165,
+    "sha256":  "d59f1bb94fb117a663adfb2804639abdf773fbef09f0e8e414ea373e123bfa26",
     "notes":  [
-                  "HERO BRAWL has three new heroes. LOW TIDE: a harpoon on a rope, an anchor that hauls you up walls, a bubble, and a flood",
-                  "WINTERJAW: lances of ice that slow people down, a wall of ice, a pounce with the claws first, and a blizzard",
-                  "PUNCHCLOCK: saw gears that bounce off walls, an alarm clock that blows up, four seconds back in time, and he can stop the clock",
-                  "The hero room in the old fire station is bigger, with a place for each of the six",
-                  "The third role is in the shop: LOOKOUT, 11,000 baboons. Hold the spyglass to your eye, keep the monster in the middle, and everyone sees where it is, even through walls",
-                  "When a version is closed, the game now tells you to update. Install the new one over the old one and you keep everything you own",
+                  "Two new Be the Monster maps. THE LIGHTHOUSE: a storm, a turning beam and a cold sea. THE LAST STOP: a dead subway station where the express still comes through, and it doesn\u0027t brake",
+                  "Two new monsters. THE DREDGE throws a hook that rips an arm off and reels you in. BROODMOTHER wraps you in web and spits acid",
+                  "About every other hunt has a surprise: it rains blood, there\u0027s hardly any gravity, everyone\u0027s head is huge, everyone is much too fast, or there are two monsters",
+                  "THE SANDBOX is new. You\u0027re as small as a bug in somebody\u0027s backyard, and the toys bite",
+                  "Much more gore: dying bodies kick and reach for a head that isn\u0027t there, bloody hands leave prints, and you can hit people with a ripped-off arm",
+                  "Throwing somebody goes as far as you swing, every time",
+                  "Eleven new things in the shop, and one bargain every day",
                   "Everyone in a room needs this version: older versions can\u0027t join"
               ]
 }

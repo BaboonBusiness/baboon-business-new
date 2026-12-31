@@ -22,6 +22,7 @@
   --edge:clamp(20px,5vw,72px)
 }
 *{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
 html{scroll-behavior:smooth;scroll-padding-top:24px}
 body{margin:0;background:var(--night);color:var(--cream);font:600 1.0625rem/1.6 Aileron,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-weight:800;line-height:1.02;margin:0;text-wrap:balance}
@@ -63,14 +64,26 @@ section{padding:clamp(56px,9vw,112px) var(--edge) 0}
 @keyframes turn{to{transform:rotate(1turn)}}
 
 /* ---------- install ---------- */
+.go{margin-top:20px;border:0;font-family:inherit;cursor:pointer}
+.go[disabled]{opacity:.55;cursor:default;transform:none}
+.box{margin-top:22px;background:var(--wall);border-radius:18px;padding:22px 24px;max-width:36em}
+.box b{display:block;font-weight:800;font-size:1.2rem;line-height:1.3}
+.box p{color:var(--soft);margin-top:8px}
+.box ul{color:var(--soft);margin:10px 0 0;padding-inline-start:1.15em}.box li{display:list-item;padding:0;margin:7px 0}.box li::before{content:none}
+.bar{height:16px;border-radius:8px;background:var(--night);overflow:hidden;margin-top:14px}
+.bar i{display:block;height:100%;width:0;background:var(--brass);transition:width .2s linear}
+.box.good b{color:#7fe0a0}.box.bad b{color:#ff8a78}
+.link{display:inline;background:none;border:0;padding:0;font:inherit;color:var(--brass);text-decoration:underline;cursor:pointer;text-align:left}
+.link:hover{color:var(--brass-lit)}
+.old{margin-top:8px;color:var(--soft);max-width:36em}.old summary{cursor:pointer;color:var(--brass);padding:8px 0}.old p{margin-top:8px}
 .two{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(36px,6vw,96px);align-items:start}
 .steps{list-style:none;counter-reset:s;margin:34px 0 0;padding:0}
 .steps li{counter-increment:s;display:grid;grid-template-columns:52px 1fr;gap:6px 20px;padding:0 0 30px}
 .steps li::before{content:counter(s);grid-row:span 2;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:1.35rem;color:var(--ink);background:var(--brass)}
 .steps h3{font-size:1.25rem;line-height:1.25;align-self:center}
 .steps li p{grid-column:2;color:var(--soft);max-width:36em}
-.old{color:var(--soft);max-width:40em}.old summary{cursor:pointer;color:var(--brass);padding:8px 0;font-size:1.1rem}
 .addr{color:var(--cream);font-weight:800;overflow-wrap:anywhere}
+#pc>summary{font-size:1.1rem}#pc>.steps{margin-top:20px}
 .side{background:var(--wall);border-radius:18px;padding:clamp(24px,3vw,36px)}
 .side h3{font-size:1.45rem}
 .side p{color:var(--soft);margin-top:12px}
@@ -107,9 +120,9 @@ footer p{color:var(--soft);font-size:.95rem;flex-basis:100%;max-width:60em}
     <h1>Baboon Business</h1>
     <p class="lead">A free multiplayer VR horror playground for Meta Quest. You move with your arms: push off the ground, climb the walls and throw yourself across the map.</p>
     <div class="get">
-      <a class="button" id="download" href="https://github.com/BaboonBusiness/baboon-business-new/releases/latest/download/baboon-business.apk">
+      <a class="button" id="get" href="#install">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M6.5 10 12 15.5 17.5 10M4 20.5h16"/></svg>
-        Download the game
+        Get the game
       </a>
       <p class="facts"><b id="version">Newest version</b><span id="details">APK file for Meta Quest</span></p>
     </div>
@@ -123,10 +136,10 @@ footer p{color:var(--soft);font-size:.95rem;flex-basis:100%;max-width:60em}
     <h2 id="gates">Six gates, pick one</h2>
     <p class="under">They all stand in the same lobby. Walk through with your friends, or meet someone new.</p>
     <ul class="gates">
-      <li style="--gate:#a81a10;--lit:#ff6a55"><div class="arch"><img src="img/monster.jpg" alt="A tall monster blocks the way out of a hay maze at night" width="720" height="900" loading="lazy"></div><h3>Be the Monster</h3><p>One of you hunts, everyone else has to escape. Six monsters, five maps.</p></li>
+      <li style="--gate:#a81a10;--lit:#ff6a55"><div class="arch"><img src="img/monster.jpg" alt="A tall monster blocks the way out of a hay maze at night" width="720" height="900" loading="lazy"></div><h3>Be the Monster</h3><p>One of you hunts, everyone else has to escape. Eight monsters, seven maps.</p></li>
       <li style="--gate:#0f6d3a;--lit:#52d38a"><div class="arch"><img src="img/mart.jpg" alt="Baboon Mart, a 1950s supermarket with its mascot Babs" width="720" height="900" loading="lazy"></div><h3>Baboon Business</h3><p>Work at Baboon Mart. At midnight the lamps go out and the customers turn on you.</p></li>
       <li style="--gate:#1c46c9;--lit:#7fa5ff"><div class="arch"><img src="img/boxing.jpg" alt="Two baboons box in a ring under a golden statue" width="720" height="900" loading="lazy"></div><h3>Boxing Arena</h3><p>100 HP each. The harder you hit, the more it hurts.</p></li>
-      <li style="--gate:#c97a1c;--lit:#ffbe63"><div class="arch"><img src="img/sandbox.jpg" alt="Baboons in front of a giant sand castle at sunset" width="720" height="900" loading="lazy"></div><h3>Sandbox</h3><p>A giant sand castle to climb and mess around in.</p></li>
+      <li style="--gate:#c97a1c;--lit:#ffbe63"><div class="arch"><img src="img/sandbox.jpg" alt="Two tiny baboons on a giant mousetrap in a backyard sandbox, with a sand castle and a toy dinosaur behind them" width="720" height="900" loading="lazy"></div><h3>Sandbox</h3><p>You're the size of a bug in somebody's backyard, and the toys bite.</p></li>
       <li style="--gate:#6d5a1c;--lit:#e6c667"><div class="arch"><img src="img/blackout.jpg" alt="Something stands in the torch light at the end of a dark factory corridor" width="720" height="900" loading="lazy"></div><h3>Blackout</h3><p>A dark factory. Three things to do before something finds you.</p></li>
       <li style="--gate:#5a2bb0;--lit:#b79bff"><div class="arch"><img src="img/hero.jpg" alt="Three heroes in the street of a ruined city" width="720" height="900" loading="lazy"></div><h3>Hero Brawl</h3><p>Pick a hero and fight everyone in a ruined city. Bots fill in when you're few.</p></li>
     </ul>
@@ -136,7 +149,7 @@ footer p{color:var(--soft);font-size:.95rem;flex-basis:100%;max-width:60em}
 <section id="install" aria-labelledby="how">
   <div class="wrap two">
     <div>
-      <h2 id="how">How to install it</h2>
+      <h2 id="how">Put it on your headset</h2>
       <p class="under" id="where">You don't need a computer. Put your headset on and do it all in there.</p>
       <ol class="steps">
         <li><h3>Open this page in your headset</h3><p>Open the Browser and go to <b class="addr">baboonbusiness.github.io/<wbr>baboon-business-new</b></p></li>
@@ -145,17 +158,23 @@ footer p{color:var(--soft);font-size:.95rem;flex-basis:100%;max-width:60em}
         <li><h3>Play</h3><p>Start Baboon Business from your app library. If you don't see it there, look under Unknown Sources.</p></li>
       </ol>
       <details class="old" id="pc"><summary>It won't open? Use a computer</summary>
+      <p>You need Chrome or Edge on the computer, and the USB cable of your headset. No other program.</p>
       <ol class="steps">
-        <li><h3>Switch on Developer Mode</h3><p>In the Meta Horizon app on your phone, open your headset's settings and turn on Developer Mode. Meta asks for a verified developer account, and you must be 18 for that. If you're younger, ask a parent.</p></li>
-        <li><h3>Download the game on your computer</h3><p>Use the button at the top of this page. You get one APK file.</p></li>
-        <li><h3>Send it to your headset</h3><p>Connect the headset with a USB cable and allow it inside the headset. Then install the APK with <a href="https://sidequestvr.com/setup-howto" rel="noopener">SideQuest</a>, a free program for this.</p></li>
-        <li><h3>Play</h3><p>In your headset's app library, look under Unknown Sources and start Baboon Business.</p></li>
+        <li><h3>Only the first time: Developer Mode</h3><p>In the Meta Horizon app on your phone, open your headset's settings and turn on Developer Mode. Meta wants a verified developer account for that, and you must be 18. If you're younger, ask a parent.</p></li>
+        <li><h3>Plug your headset into the computer</h3><p>Switch it on and unlock it.</p></li>
+        <li><h3>Press the button</h3><div style="grid-column:2">
+          <button class="button go" id="go" type="button">Install on my headset</button>
+          <div class="box" id="box" role="status" aria-live="polite" hidden><b id="say"></b><p id="more" hidden></p><ul id="tips" hidden></ul><div class="bar" id="bar" hidden><i></i></div></div>
+          <details class="old" id="byhand"><summary>I want the file instead</summary>
+            <p><a id="download" href="https://github.com/BaboonBusiness/baboon-business-new/releases/latest/download/baboon-business.apk">Download the APK</a>. Then <button class="link" id="choose" type="button">install the downloaded file from here</button>, or use <a href="https://sidequestvr.com/setup-howto" rel="noopener">SideQuest</a>.</p><input type="file" id="file" accept=".apk" hidden></details>
+        </div></li>
+        <li><h3>Play</h3><p>In your headset, open the app library, choose Unknown Sources and start Baboon Business.</p></li>
       </ol>
       </details>
     </div>
     <aside class="side">
       <h3>Already have the game?</h3>
-      <p>Download it again and open it from your files again. It goes right over the old one. Don't uninstall first, so your player ID, baboons and items stay.</p>
+      <p>Download it again and open it from your files again: the new version goes right over the old one. Don't delete the old one first, so your player ID, baboons and items stay.</p>
       <p>Everyone in a room needs the same version. If you can't find your friends, one of you has an old one.</p>
       <h3 id="newshead" hidden>What changed lately</h3>
       <ul class="news" id="news" hidden></ul>
@@ -176,7 +195,50 @@ footer p{color:var(--soft);font-size:.95rem;flex-basis:100%;max-width:60em}
   </div>
 </footer>
 
+<script src="install.js"></script>
 <script>
+// The install button (install.js does the work)
+(() => {
+  const $ = id => document.getElementById(id), box = $('box'), I = window.BaboonInstall, ua = navigator.userAgent; let list = null, bytes = 0, busy = false, picked = null;
+  const link = (t, u) => { const a = document.createElement('a'); a.href = u; a.rel = 'noopener'; a.textContent = t; return a; };
+  function show(kind, title, more, tips, part) {
+    box.hidden = false; box.className = 'box ' + kind; $('say').textContent = title; $('more').hidden = !more; $('more').textContent = more || ''; $('bar').hidden = part == null; if (part != null) $('bar').firstElementChild.style.width = (part * 100).toFixed(1) + '%';
+    $('tips').hidden = !tips; $('tips').replaceChildren(...(tips || []).map(t => { const li = document.createElement('li'); li.append(...[].concat(t)); return li; }));
+  }
+  const DRIVER = 'https://developers.meta.com/horizon/downloads/package/oculus-adb-drivers/';
+  const HELP = {
+    'nothing-picked': ['Your headset wasn\'t picked', 'If it wasn\'t in the list:', ['Is Developer Mode on? Restart the headset after switching it on.', 'Try another USB cable. Many cables only charge.', 'Put the headset on: it may be asking something. Press Allow.', ['On Windows it may need ', link('Meta\'s USB driver', DRIVER), '. Install it and plug in again.']]],
+    busy: ['Another program is using your headset', '', ['Close SideQuest, Meta Quest Developer Hub and anything else that talks to the headset.', 'Pull the cable out, plug it in again and press the button.']],
+    driver: ['Your computer won\'t let the browser use the headset', '', ['Close SideQuest and Meta Quest Developer Hub, then plug in again.', ['Still the same on Windows? Install ', link('Meta\'s USB driver', DRIVER), ' and plug in again.']]],
+    developer: ['This headset isn\'t in Developer Mode yet', 'Turn it on (step 1 for the computer), restart the headset and try again.'],
+    refused: ['The headset said no', 'Plug it in again, put it on, and press Allow when it asks about USB debugging.'],
+    'not-a-quest': ['That\'s not a Quest', 'Press the button again and pick your headset in the list.'],
+    full: ['Your headset is full', 'The game needs about 1.5 GB free. Delete something and press the button again.'],
+    'other-copy': ['There\'s another copy of the game on it', 'It didn\'t come from this page, so it can\'t be updated. Delete it in the headset and press the button again.'],
+    older: ['Your headset already has a newer version', 'You\'re ready to play.'],
+    unplugged: ['The cable came loose', 'Plug it in again and press the button. Nothing is broken.'],
+    download: ['The download stopped', 'Check your internet and press the button again. If it keeps stopping, use "I want the file instead" below.'],
+    'not-allowed': ['The headset didn\'t allow it', 'Put it on, look for a question, and press the button again.'],
+    browser: ['This browser can\'t do it', 'Open this page in Chrome or Edge on a computer.']
+  };
+  const STEP = { plug: ['Pick your headset in the list', 'It\'s called Quest. Then press Connect.'], check: ['Saying hello to your headset', ''], allow: ['Now look inside your headset', 'Tick "Always allow from this computer" and press Allow.'], send: ['Sending the game', 'Leave the cable in.'], finish: ['Almost done', 'The headset is unpacking the game. Leave the cable in.'] };
+  async function start(file) {
+    if (busy) return; if (!list && !file) { $('byhand').open = true; show('', 'Download the file first', 'Then press "install the downloaded file from here".'); return; } busy = true; $('go').disabled = true;
+    try {
+      const name = await I.install({ list, file, bytes: file ? file.size : bytes, tell: (s, p) => { const t = s === 'send' ? STEP.send[0] + ': ' + Math.floor(p * 100) + ' %' : STEP[s][0]; show('', t, STEP[s][1], null, s === 'send' || s === 'finish' ? p : null); } });
+      show('good', 'Done! The game is on your ' + (name || 'headset'), 'Unplug it, open the app library, choose Unknown Sources and start Baboon Business.');
+    } catch (e) { const h = HELP[e.code] || ['That didn\'t work', 'Plug the headset in again and press the button once more. If it keeps happening, tell us on Discord: ' + String(e.message).slice(0, 140)]; show(e.code === 'older' ? 'good' : 'bad', h[0], h[1], h[2]); }
+    busy = false; $('go').disabled = false;
+  }
+  window.addEventListener('beforeunload', e => { if (busy) e.preventDefault(); });
+  if (!I.works()) {
+    $('go').disabled = true; $('go').hidden = true; $('choose').hidden = true; const inside = /OculusBrowser/.test(ua), phone = /iPhone|iPad|Android/.test(ua); if (inside) $('get').href = $('download').href;
+    show('', inside ? 'Open this page on a computer' : phone ? 'You need a computer for this' : 'Open this page in Chrome or Edge', location.host + location.pathname + (inside || phone ? ' in Chrome or Edge. Then plug your headset in there.' : '. This browser can\'t talk to a headset.'));
+  }
+  $('go').onclick = () => start(null); $('choose').onclick = () => $('file').click(); $('file').onchange = () => { if ($('file').files[0]) { picked = $('file').files[0]; show('', 'Ready: ' + picked.name, 'Press the button.'); $('go').onclick = () => start(picked); } };
+  fetch('apk/pieces.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : Promise.reject()).then(p => { list = p.pieces; bytes = p.bytes; }).catch(() => { });
+})();
+
 // latest.json is written by the upload step after every new build
 fetch('latest.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : Promise.reject()).then(v => {
   const $ = id => document.getElementById(id), show = (...ids) => ids.forEach(i => $(i).hidden = false);
