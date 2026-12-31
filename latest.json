@@ -1,15 +1,16 @@
 {
-    "version":  "0.1.86",
-    "code":  87,
-    "date":  "2026-12-30T15:48:57Z",
-    "bytes":  460294769,
-    "sha256":  "7125b7b762f1e97f9dfad0ef56bce4187a25772514b44b7f23ec4e44c73f7fff",
+    "version":  "0.1.87",
+    "code":  88,
+    "date":  "2026-12-31T01:36:23Z",
+    "bytes":  460305353,
+    "sha256":  "4b580ffe16090f662a70b4507f5943c6bc52bd93bde7d7349cf5437379092943",
     "notes":  [
                   "HERO BRAWL has three new heroes. LOW TIDE: a harpoon on a rope, an anchor that hauls you up walls, a bubble, and a flood",
                   "WINTERJAW: lances of ice that slow people down, a wall of ice, a pounce with the claws first, and a blizzard",
                   "PUNCHCLOCK: saw gears that bounce off walls, an alarm clock that blows up, four seconds back in time, and he can stop the clock",
                   "The hero room in the old fire station is bigger, with a place for each of the six",
                   "The third role is in the shop: LOOKOUT, 11,000 baboons. Hold the spyglass to your eye, keep the monster in the middle, and everyone sees where it is, even through walls",
+                  "When a version is closed, the game now tells you to update. Install the new one over the old one and you keep everything you own",
                   "Everyone in a room needs this version: older versions can\u0027t join"
               ]
 }
