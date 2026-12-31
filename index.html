@@ -69,6 +69,8 @@ section{padding:clamp(56px,9vw,112px) var(--edge) 0}
 .steps li::before{content:counter(s);grid-row:span 2;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:1.35rem;color:var(--ink);background:var(--brass)}
 .steps h3{font-size:1.25rem;line-height:1.25;align-self:center}
 .steps li p{grid-column:2;color:var(--soft);max-width:36em}
+.old{color:var(--soft);max-width:40em}.old summary{cursor:pointer;color:var(--brass);padding:8px 0;font-size:1.1rem}
+.addr{color:var(--cream);font-weight:800;overflow-wrap:anywhere}
 .side{background:var(--wall);border-radius:18px;padding:clamp(24px,3vw,36px)}
 .side h3{font-size:1.45rem}
 .side p{color:var(--soft);margin-top:12px}
@@ -135,17 +137,25 @@ footer p{color:var(--soft);font-size:.95rem;flex-basis:100%;max-width:60em}
   <div class="wrap two">
     <div>
       <h2 id="how">How to install it</h2>
-      <p class="under">The game isn't in the Meta store, so the first time takes a few extra steps and a computer.</p>
+      <p class="under" id="where">You don't need a computer. Put your headset on and do it all in there.</p>
+      <ol class="steps">
+        <li><h3>Open this page in your headset</h3><p>Open the Browser and go to <b class="addr">baboonbusiness.github.io/<wbr>baboon-business-new</b></p></li>
+        <li><h3>Download the game</h3><p>Press <a href="https://github.com/BaboonBusiness/baboon-business-new/releases/latest/download/baboon-business.apk">Download the game</a> and wait until it's finished.</p></li>
+        <li><h3>Open it from your files</h3><p>Go to the Files app, look in Downloads and open <b class="addr">baboon-business.apk</b>. Then press Install. If your headset asks for permission first, allow it.</p></li>
+        <li><h3>Play</h3><p>Start Baboon Business from your app library. If you don't see it there, look under Unknown Sources.</p></li>
+      </ol>
+      <details class="old" id="pc"><summary>It won't open? Use a computer</summary>
       <ol class="steps">
         <li><h3>Switch on Developer Mode</h3><p>In the Meta Horizon app on your phone, open your headset's settings and turn on Developer Mode. Meta asks for a verified developer account, and you must be 18 for that. If you're younger, ask a parent.</p></li>
         <li><h3>Download the game on your computer</h3><p>Use the button at the top of this page. You get one APK file.</p></li>
         <li><h3>Send it to your headset</h3><p>Connect the headset with a USB cable and allow it inside the headset. Then install the APK with <a href="https://sidequestvr.com/setup-howto" rel="noopener">SideQuest</a>, a free program for this.</p></li>
         <li><h3>Play</h3><p>In your headset's app library, look under Unknown Sources and start Baboon Business.</p></li>
       </ol>
+      </details>
     </div>
     <aside class="side">
       <h3>Already have the game?</h3>
-      <p>Download it again and install it the same way, right over the old one. Don't uninstall first, so your player ID, baboons and items stay.</p>
+      <p>Download it again and open it from your files again. It goes right over the old one. Don't uninstall first, so your player ID, baboons and items stay.</p>
       <p>Everyone in a room needs the same version. If you can't find your friends, one of you has an old one.</p>
       <h3 id="newshead" hidden>What changed lately</h3>
       <ul class="news" id="news" hidden></ul>
