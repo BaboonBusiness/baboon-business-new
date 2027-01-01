@@ -120,7 +120,7 @@ footer p{color:var(--soft);font-size:.95rem;flex-basis:100%;max-width:60em}
     <h1>Baboon Business</h1>
     <p class="lead">A free multiplayer VR horror playground for Meta Quest. You move with your arms: push off the ground, climb the walls and throw yourself across the map.</p>
     <div class="get">
-      <a class="button" id="get" href="#install">
+      <a class="button" id="get" href="https://github.com/BaboonBusiness/baboon-business-new/releases/latest/download/baboon-business.apk">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M6.5 10 12 15.5 17.5 10M4 20.5h16"/></svg>
         Get the game
       </a>
@@ -150,7 +150,7 @@ footer p{color:var(--soft);font-size:.95rem;flex-basis:100%;max-width:60em}
   <div class="wrap two">
     <div>
       <h2 id="how">Put it on your headset</h2>
-      <p class="under" id="where">You don't need a computer. Put your headset on and do it all in there.</p>
+      <p class="under" id="where" role="status">You don't need a computer. Put your headset on and do it all in there.</p>
       <ol class="steps">
         <li><h3>Open this page in your headset</h3><p>Open the Browser and go to <b class="addr">baboonbusiness.github.io/<wbr>baboon-business-new</b></p></li>
         <li><h3>Download the game</h3><p>Press <a href="https://github.com/BaboonBusiness/baboon-business-new/releases/latest/download/baboon-business.apk">Download the game</a> and wait until it's finished.</p></li>
@@ -231,8 +231,15 @@ footer p{color:var(--soft);font-size:.95rem;flex-basis:100%;max-width:60em}
     busy = false; $('go').disabled = false;
   }
   window.addEventListener('beforeunload', e => { if (busy) e.preventDefault(); });
+  // The big button is a plain download link. The page stays open, so it goes on to the steps and says what comes next
+  const inside = /OculusBrowser/.test(ua), phone = /iPhone|iPad|Android/.test(ua);
+  $('get').addEventListener('click', () => setTimeout(() => {
+    const b = document.createElement('b'); b.textContent = 'Your download is starting.';
+    $('where').replaceChildren(b, inside ? ' When it\'s finished, go on with step 3.' : ' The game only runs on a Quest, so open this page in your headset' + (phone ? ' and download it there.' : ', or use the computer way below the steps.'));
+    $('install').scrollIntoView();
+  }, 400));
   if (!I.works()) {
-    $('go').disabled = true; $('go').hidden = true; $('choose').hidden = true; const inside = /OculusBrowser/.test(ua), phone = /iPhone|iPad|Android/.test(ua); if (inside) $('get').href = $('download').href;
+    $('go').disabled = true; $('go').hidden = true; $('choose').hidden = true;
     show('', inside ? 'Open this page on a computer' : phone ? 'You need a computer for this' : 'Open this page in Chrome or Edge', location.host + location.pathname + (inside || phone ? ' in Chrome or Edge. Then plug your headset in there.' : '. This browser can\'t talk to a headset.'));
   }
   $('go').onclick = () => start(null); $('choose').onclick = () => $('file').click(); $('file').onchange = () => { if ($('file').files[0]) { picked = $('file').files[0]; show('', 'Ready: ' + picked.name, 'Press the button.'); $('go').onclick = () => start(picked); } };
