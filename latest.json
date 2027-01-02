@@ -1,23 +1,15 @@
 {
-    "version":  "0.1.89",
-    "code":  90,
-    "date":  "2027-01-02T06:56:50Z",
-    "bytes":  528026929,
-    "sha256":  "735eaf6f0d92cb46f25346fa5a5e6c7902c58c1d04b70be47f91f5559278b5be",
+    "version":  "0.1.90",
+    "code":  91,
+    "date":  "2027-01-02T10:04:00Z",
+    "bytes":  530083201,
+    "sha256":  "bf5de333380b77b89bac73777a37f6cf684b018e742b855206640d3a9d9920e7",
     "notes":  [
-                  "BABOON BUSINESS has a story now: after the third shift you drive home, and somebody is waiting at the stop sign. 13 parts, alone or with friends",
-                  "Your progress is saved. Load any part you\u0027ve reached on the tablet; friends have to have got to the same part",
-                  "KAREN comes into the mart. She has questions, she throws things off the shelves, and the only thing that helps is the bat in the freezer",
-                  "The P.A. talks, with a real person\u0027s voice",
-                  "Rooms don\u0027t die anymore: when whoever started it leaves or crashes, everybody moves on together and the round goes on",
-                  "LIGHTS OUT, a new way to play BE THE MONSTER: the baboons only have a flashlight, the monster sees everything",
-                  "BE THE MONSTER has no random events anymore: no low gravity, no blood rain, no big heads",
-                  "New monster: SLICE \u0026 DICE. Its arm is a blade, and it cuts through walls, glass and people any way you swing it",
-                  "SAWBONES has a new saw. Grind it along a wall and the sparks light up the dark",
-                  "Chip somebody and you can peel their skin off from there",
-                  "Thrown at a wall, people get smushed flat onto it. They don\u0027t slide down, and you can peel them off slowly",
-                  "Look in a mirror and you see your name and your badges",
-                  "The LIV camera keeps recording when you put it away",
+                  "THE DREDGE can pull the anchor out of its own back: reach behind you and grip. Hit somebody and an arm comes off, hit again and the other one goes, and the third hit blows them apart",
+                  "Press the trigger while you hold the anchor to throw it on its chain. Let go and it goes back into your back",
+                  "The Owner can send announcements to a room, or to everybody who is playing",
+                  "Moving around needs about half the internet data it did before, so full rooms run easier on slow Wi-Fi",
+                  "From the last version: a story with 13 parts that saves your progress, KAREN in the mart, LIGHTS OUT, SLICE \u0026 DICE, and rooms that go on when whoever started them leaves",
                   "Everyone in a room needs this version: older versions can\u0027t join"
               ]
 }
